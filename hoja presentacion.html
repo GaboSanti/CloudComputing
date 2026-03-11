@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Presentación</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            width: 90%;
+            max-width: 500px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #007bff;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 10px 0;
+            color: #333;
+        }
+        h2 {
+            font-size: 1.1rem;
+            color: #007bff;
+            font-weight: 400;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .info-section {
+            text-align: left;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        .info-item {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        .info-item strong {
+            color: #333;
+            display: block;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+        .social-links {
+            margin-top: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150" alt="Foto de Perfil" class="profile-img">
+
+        <h1>Gabriel Santibañez Carpintero</h1>
+
+        <h2>Estudiante de Redes</h2>
+
+        <div class="info-section">
+            <div class="info-item">
+                <strong>Sobre mí</strong>
+                Hola, soy un estudiante apasionado por la tecnología con enfoque en resolver problemas complejos.
+            </div>
+
+            <div class="info-item">
+                <strong>Correo Electrónico</strong>
+                20243rd011@utez.edu.mx
+            </div>
+
+            <div class="info-item">
+                <strong>Ubicación</strong>
+                Morelos, México
+            </div>
+        </div>
+
+        <div class="social-links">
+            <a href="#" class="btn">Ver mi portafolio
